@@ -40,7 +40,7 @@ Está construida en un único archivo HTML con JavaScript vanilla. Sin framework
 | ✅ Asistencia | Control de presencia por jugador y sesión (solo jugadores activos), faltas justificadas y **faltas por lesión**, incorporación por sesión, **jugador cedido / fuera temporal** (las sesiones que entrena con otro equipo no cuentan como falta), **previsión de asistencia** antes del entreno o partido y **alertas** (3 faltas seguidas sin justificar o asistencia real por debajo del 70 %) |
 | ⏱️ Reloj y Campo | **Cronómetro de partido** (cuartos, cuenta atrás) y **de sesión** (plan estándar de 90 min); **modo Campo** para marcar la asistencia con botones grandes; **alineación rápida** para partidos de entrenamiento; **nota rápida** del entrenador (botón 📝) |
 | 👥 Jugadores | Ficha de cada jugador con valoración, minutos y cuartos, **evolución por período**, **registro de lesiones y molestias** y **notas del entrenador** |
-| 📚 Biblioteca | **389 ejercicios del club** en 7 categorías (porteros y juegos incluidos) y **140 pizarras** (se actualizan solas al abrir la app con internet), con buscador y orden por número, más los ejercicios propios de cada entrenador |
+| 📚 Biblioteca | **401 ejercicios del club** en 7 categorías (porteros y juegos incluidos) y **154 pizarras** (se actualizan solas al abrir la app con internet), con buscador y orden por número, más los ejercicios propios de cada entrenador |
 | 🖊️ Pizarra | Pizarra táctica vectorial: dibujo, figuras, guardado y envío (ver abajo) |
 
 **Acceso:** cada entrenador usa su **propia copia** de la app, así que entra directamente como **Manager** de sus datos (sin pantalla de roles ni contraseña por defecto). Si quiere, puede proteger la app con su propia contraseña (ver «Novedades v1.6»).
@@ -104,7 +104,7 @@ Está construida en un único archivo HTML con JavaScript vanilla. Sin framework
 - **No guarda nada** ni toca partidos, minutos o valoraciones; el resultado se copia como texto para WhatsApp
 
 ### 📚 Biblioteca ampliada
-- La biblioteca del club pasa a **389 ejercicios** y **140 pizarras**, con más ejercicios físicos, tácticos, de calentamiento y juegos
+- La biblioteca del club pasa a **389 ejercicios** y **154 pizarras**, con más ejercicios físicos, tácticos, de calentamiento y juegos
 
 ---
 
